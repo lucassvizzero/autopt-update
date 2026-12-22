@@ -1,0 +1,4 @@
+*.pem
+*.reg
+*.command
+.DS_Store

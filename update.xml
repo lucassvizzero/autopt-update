@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+  <app appid='enkkolghipeoijpgkgcnonbahkgodldc'>
+    <updatecheck codebase='https://lucassvizzero.github.io/autopt-update/AutoPT.crx' version='10.90.0' />
+  </app>
+</gupdate>
